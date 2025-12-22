@@ -1,0 +1,20 @@
+# Copy this file to .env and update the values
+# Database Configuration
+DB_USER=attendance_user
+DB_PASS=attpass
+DB_HOST=localhost
+DB_NAME=attendance_db
+
+# JWT Secret Key (change this in production!)
+JWT_SECRET_KEY=super-secret-change-me-in-production-12345
+
+# College Location (default: Bangalore coordinates)
+COLLEGE_LAT=12.9715987
+COLLEGE_LON=77.594566
+
+# Allowed radius in meters for attendance marking
+ALLOWED_RADIUS_METERS=100
+
+# QR Code default duration in minutes
+QR_DEFAULT_DURATION_MIN=2
+
